@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-09T16:47:24.065149+00:00",
+  "updated_at": "2026-11-16T16:16:12.362739+00:00",
   "notes": "Papers already posted in weekly research digest issues. The weekly paper report skips these DOIs/URLs.",
   "papers": [
     {
@@ -1433,6 +1433,127 @@
       "published": "2026-10-26",
       "category": "policy",
       "first_seen": "2026-11-09"
+    },
+    {
+      "title": "CannSelect: A high-quality genotyping platform for Cannabis sativa",
+      "url": "https://doi.org/10.1371/journal.pone.0357319",
+      "doi": "10.1371/journal.pone.0357319",
+      "journal": "PLOS One",
+      "authors": "Wilkerson et al.",
+      "year": 2026,
+      "published": "2026-11-11",
+      "category": "agronomy",
+      "first_seen": "2026-11-16"
+    },
+    {
+      "title": "In vivo blood and ex vivo brain solid-phase microextraction coupled with LC-MS/MS for mapping unbound cannabidiol, phase I metabolites, and endocannabinoid tone",
+      "url": "https://doi.org/10.3389/fphar.2026.1980760",
+      "doi": "10.3389/fphar.2026.1980760",
+      "journal": "Frontiers in Pharmacology",
+      "authors": "Mosińska et al.",
+      "year": 2026,
+      "published": "2026-10-26",
+      "category": "medical",
+      "first_seen": "2026-11-16"
+    },
+    {
+      "title": "Cannabidiol and fronto-parietal EEG connectivity in autistic children",
+      "url": "https://doi.org/10.1093/cercor/bhag188",
+      "doi": "10.1093/cercor/bhag188",
+      "journal": "Cerebral Cortex",
+      "authors": "Parrella et al.",
+      "year": 2026,
+      "published": "2026-11-04",
+      "category": "medical",
+      "first_seen": "2026-11-16"
+    },
+    {
+      "title": "Genome-scale mathematical model of cannabis glandular trichome metabolism and identification of a missing link in terpenoid biosynthesis",
+      "url": "https://doi.org/10.3389/fpls.2026.1850941",
+      "doi": "10.3389/fpls.2026.1850941",
+      "journal": "Frontiers in Plant Science",
+      "authors": "Lange et al.",
+      "year": 2026,
+      "published": "2026-11-11",
+      "category": "agronomy",
+      "first_seen": "2026-11-16"
+    },
+    {
+      "title": "Pilot study of a local exhaust ventilation system to control particle and terpene concentrations during cannabis processing",
+      "url": "https://doi.org/10.3389/fpubh.2026.1964267",
+      "doi": "10.3389/fpubh.2026.1964267",
+      "journal": "Frontiers in Public Health",
+      "authors": "Krevanko et al.",
+      "year": 2026,
+      "published": "2026-10-23",
+      "category": "policy",
+      "first_seen": "2026-11-16"
+    },
+    {
+      "title": "Cannabis sativa Extract Modulates Gut Microbial Metabolism in Autism Spectrum Disorder and Neurotypical Microbiota: An Exploratory In Vitro Study",
+      "url": "https://doi.org/10.3390/nu18223728",
+      "doi": "10.3390/nu18223728",
+      "journal": "Nutrients",
+      "authors": "Oliveira et al.",
+      "year": 2026,
+      "published": "2026-11-10",
+      "category": "medical",
+      "first_seen": "2026-11-16"
+    },
+    {
+      "title": "Overcoming cannabis-related stigma and barriers in clinical trial recruitment among underrepresented populations",
+      "url": "https://doi.org/10.1186/s42238-026-00525-6",
+      "doi": "10.1186/s42238-026-00525-6",
+      "journal": "Journal of Cannabis Research",
+      "authors": "Palidora et al.",
+      "year": 2026,
+      "published": "2026-10-16",
+      "category": "policy",
+      "first_seen": "2026-11-16"
+    },
+    {
+      "title": "Valorization of grape leaf agro-waste for sustainable dyeing of hemp and silk: a Box-Behnken design and bio-mordanting methodology",
+      "url": "https://doi.org/10.1007/s11696-026-05744-y",
+      "doi": "10.1007/s11696-026-05744-y",
+      "journal": "Chemical Papers",
+      "authors": "Adeel et al.",
+      "year": 2026,
+      "published": "2026-11-12",
+      "category": "textile",
+      "first_seen": "2026-11-16"
+    },
+    {
+      "title": "From ancient remedy to modern use: cannabis and cannabinoids in cancer care in the United States",
+      "url": "https://doi.org/10.3389/fonc.2026.1878313",
+      "doi": "10.3389/fonc.2026.1878313",
+      "journal": "Frontiers in Oncology",
+      "authors": "Behl et al.",
+      "year": 2026,
+      "published": "2026-11-05",
+      "category": "medical",
+      "first_seen": "2026-11-16"
+    },
+    {
+      "title": "Neurophysiological and Behavioural Effects of Combined Cannabis Concentrates and Alcohol Among People Who Regularly Use Alcohol and Cannabis",
+      "url": "https://doi.org/10.1111/adb.70194",
+      "doi": "10.1111/adb.70194",
+      "journal": "Addiction Biology",
+      "authors": "Hetelekides et al.",
+      "year": 2026,
+      "published": "2026-10-27",
+      "category": "medical",
+      "first_seen": "2026-11-16"
+    },
+    {
+      "title": "Cannabis Use Modalities and Their Associations with Cannabis Use Disorder Severity",
+      "url": "https://doi.org/10.1080/10826084.2026.2753019",
+      "doi": "10.1080/10826084.2026.2753019",
+      "journal": "Substance Use & Misuse",
+      "authors": "Keen et al.",
+      "year": 2026,
+      "published": "2026-11-15",
+      "category": "policy",
+      "first_seen": "2026-11-16"
     }
   ]
 }

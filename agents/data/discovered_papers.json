@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-16T16:16:12.362739+00:00",
+  "updated_at": "2026-11-23T18:36:17.519123+00:00",
   "notes": "Papers already posted in weekly research digest issues. The weekly paper report skips these DOIs/URLs.",
   "papers": [
     {
@@ -1554,6 +1554,138 @@
       "published": "2026-11-15",
       "category": "policy",
       "first_seen": "2026-11-16"
+    },
+    {
+      "title": "Cannabidiol for Severe Behavioral Problems in Youths With Intellectual Disability: A Randomized Clinical Trial",
+      "url": "https://doi.org/10.1001/jamapediatrics.2026.5152",
+      "doi": "10.1001/jamapediatrics.2026.5152",
+      "journal": "JAMA Pediatrics",
+      "authors": "Daryl Efron et al.",
+      "year": 2026,
+      "published": "2026-11-16",
+      "category": "medical",
+      "first_seen": "2026-11-23"
+    },
+    {
+      "title": "Daily cannabis, alcohol, and cigarette use in the Canadian provinces: results from the 2023 to 2024 Canadian Community Health Survey",
+      "url": "https://doi.org/10.1503/cmaj.260962",
+      "doi": "10.1503/cmaj.260962",
+      "journal": "Canadian Medical Association Journal",
+      "authors": "André J. McDonald et al.",
+      "year": 2026,
+      "published": "2026-11-22",
+      "category": "policy",
+      "first_seen": "2026-11-23"
+    },
+    {
+      "title": "Association Between prenatal cannabis use and pregnancy loss: a population-based retrospective cohort study",
+      "url": "https://doi.org/10.1093/aje/kwag298",
+      "doi": "10.1093/aje/kwag298",
+      "journal": "American Journal of Epidemiology",
+      "authors": "Lyndsay A. Avalos et al.",
+      "year": 2026,
+      "published": "2026-11-23",
+      "category": "policy",
+      "first_seen": "2026-11-23"
+    },
+    {
+      "title": "Development of a quantitative LC-MS/MS method for the analysis of seventeen cannabinoids in various ingestible cannabinoid hemp products",
+      "url": "https://doi.org/10.1080/19440049.2026.2747803",
+      "doi": "10.1080/19440049.2026.2747803",
+      "journal": "Food Additives & Contaminants: Part A",
+      "authors": "Rahul S. Pawar et al.",
+      "year": 2026,
+      "published": "2026-11-19",
+      "category": "policy",
+      "first_seen": "2026-11-23"
+    },
+    {
+      "title": "Effect of Retting on the Microstructural, Chemical, and Thermal Properties of Hemp Fibres: Implications for Bio-Based Building Materials",
+      "url": "https://doi.org/10.1080/15440478.2026.2755695",
+      "doi": "10.1080/15440478.2026.2755695",
+      "journal": "Journal of Natural Fibers",
+      "authors": "Habibah Ghazali et al.",
+      "year": 2026,
+      "published": "2026-11-06",
+      "category": "textile",
+      "first_seen": "2026-11-23"
+    },
+    {
+      "title": "Inhaled cannabis and oral alcohol: driving performance and subjective driving confidence in a human laboratory study",
+      "url": "https://doi.org/10.1007/s00213-026-07202-9",
+      "doi": "10.1007/s00213-026-07202-9",
+      "journal": "Psychopharmacology",
+      "authors": "Maribeth Stafford et al.",
+      "year": 2026,
+      "published": "2026-11-21",
+      "category": "medical",
+      "first_seen": "2026-11-23"
+    },
+    {
+      "title": "State Cannabis Policies and Perceived Accessibility Among U.S. Adolescents and Young Adults",
+      "url": "https://doi.org/10.1177/25785125261508196",
+      "doi": "10.1177/25785125261508196",
+      "journal": "Cannabis and Cannabinoid Research",
+      "authors": "Lei Xu et al.",
+      "year": 2026,
+      "published": "2026-11-22",
+      "category": "policy",
+      "first_seen": "2026-11-23"
+    },
+    {
+      "title": "Low Prevalence of Adverse Outcomes in an 18-Month Follow-Up of Individuals With Chronic Pain Recently Certified for Medical Cannabis",
+      "url": "https://doi.org/10.1177/29767342261496711",
+      "doi": "10.1177/29767342261496711",
+      "journal": "Substance Use & Addiction Journal",
+      "authors": "Yuval Zolotov et al.",
+      "year": 2026,
+      "published": "2026-11-20",
+      "category": "medical",
+      "first_seen": "2026-11-23"
+    },
+    {
+      "title": "Thermal, Mechanical, and Biodegradation Properties of Polylactide/Hemp Fibre Composites",
+      "url": "https://doi.org/10.15255/kui.2026.031",
+      "doi": "10.15255/kui.2026.031",
+      "journal": "Kemija u industriji",
+      "authors": "Martina Kujavić et al.",
+      "year": 2026,
+      "published": "2026-11-21",
+      "category": "textile",
+      "first_seen": "2026-11-23"
+    },
+    {
+      "title": "Cannabidiol alleviates anxiety-like behaviors via α3-containing glycine receptors in the lateral habenula",
+      "url": "https://doi.org/10.1016/j.neuropharm.2026.111253",
+      "doi": "10.1016/j.neuropharm.2026.111253",
+      "journal": "Neuropharmacology",
+      "authors": "Qiyue Yao et al.",
+      "year": 2026,
+      "published": "2026-11-03",
+      "category": "medical",
+      "first_seen": "2026-11-23"
+    },
+    {
+      "title": "Photoperiod drives cannabinoid and flavonoid biosynthesis via coordinated transcriptional and gene-metabolite regulatory networks in industrial hemp (Cannabis sativa L.) flowers",
+      "url": "https://doi.org/10.1016/j.plaphy.2026.111914",
+      "doi": "10.1016/j.plaphy.2026.111914",
+      "journal": "Plant Physiology and Biochemistry",
+      "authors": "Aminu Shehu Abubakar et al.",
+      "year": 2026,
+      "published": "2026-11-01",
+      "category": "agronomy",
+      "first_seen": "2026-11-23"
+    },
+    {
+      "title": "Mercury accumulation in industrial hemp: translocation after foliar uptake and phytomanagement potential",
+      "url": "https://doi.org/10.1016/j.envpol.2026.129588",
+      "doi": "10.1016/j.envpol.2026.129588",
+      "journal": "Environmental Pollution",
+      "authors": "Antoine Delemazure et al.",
+      "year": 2026,
+      "published": "2026-11-20",
+      "category": "agronomy",
+      "first_seen": "2026-11-23"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-23T18:36:17.519123+00:00",
+  "updated_at": "2026-11-30T06:53:00.599795+00:00",
   "notes": "Papers already posted in weekly research digest issues. The weekly paper report skips these DOIs/URLs.",
   "papers": [
     {
@@ -1686,6 +1686,116 @@
       "published": "2026-11-20",
       "category": "agronomy",
       "first_seen": "2026-11-23"
+    },
+    {
+      "title": "Clinically Meaningful Reduction in Seizure Frequency in Patients with Tuberous Sclerosis Complex Treated with Cannabidiol",
+      "url": "https://doi.org/10.1007/s40120-026-01075-y",
+      "doi": "10.1007/s40120-026-01075-y",
+      "journal": "Neurology and Therapy",
+      "authors": "Elizabeth A. Thiele et al.",
+      "year": 2026,
+      "published": "2026-11-13",
+      "category": "medical",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "title": "Cannabis acquisition channels: associations with patterns of use and perceptions among adults who use cannabis in Israel",
+      "url": "https://doi.org/10.1016/j.drugpo.2026.105617",
+      "doi": "10.1016/j.drugpo.2026.105617",
+      "journal": "International Journal of Drug Policy",
+      "authors": "Yifat BenBaruch et al.",
+      "year": 2026,
+      "published": "2026-11-27",
+      "category": "policy",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "title": "Cannabis use and mental health symptoms in adolescents and adults: a 4-year longitudinal study",
+      "url": "https://doi.org/10.1017/s0033291726106722",
+      "doi": "10.1017/s0033291726106722",
+      "journal": "Psychological Medicine",
+      "authors": "Layla Sadek et al.",
+      "year": 2026,
+      "published": "2026-11-27",
+      "category": "policy",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "title": "Limited Efficacy of Cannabidiol on Adaptive Functioning in Boys with Profound Autism",
+      "url": "https://doi.org/10.1007/s10803-026-07576-x",
+      "doi": "10.1007/s10803-026-07576-x",
+      "journal": "Journal of Autism and Developmental Disorders",
+      "authors": "Hannah Oppenheim et al.",
+      "year": 2026,
+      "published": "2026-11-18",
+      "category": "medical",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "title": "Comparing Cannabinoid Extracts for Treating Cancer-Related Symptoms: A Randomized Placebo-Controlled and Triple-Blind Aggregate n-of-1 Clinical Trial",
+      "url": "https://doi.org/10.3390/curroncol33120727",
+      "doi": "10.3390/curroncol33120727",
+      "journal": "Current Oncology",
+      "authors": "Philippa H. Hawley et al.",
+      "year": 2026,
+      "published": "2026-11-24",
+      "category": "medical",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "title": "Mapping the health harms from cannabis use disorder in adults and adolescents: a scoping review",
+      "url": "https://doi.org/10.1186/s12889-026-30279-y",
+      "doi": "10.1186/s12889-026-30279-y",
+      "journal": "BMC Public Health",
+      "authors": "P. V. Asharani et al.",
+      "year": 2026,
+      "published": "2026-11-26",
+      "category": "policy",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "title": "Postharvest Dynamics of Cannabinoids, Terpenes, and Photosynthetic Pigments in Cannabis sativa L. cv. Fedora 17",
+      "url": "https://doi.org/10.3390/plants15233724",
+      "doi": "10.3390/plants15233724",
+      "journal": "Plants",
+      "authors": "Daniel Huebner et al.",
+      "year": 2026,
+      "published": "2026-11-27",
+      "category": "agronomy",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "title": "Moisture transport in hemp-lime composites: A diagnostic assessment of model transferability",
+      "url": "https://doi.org/10.1016/j.nxmate.2026.104134",
+      "doi": "10.1016/j.nxmate.2026.104134",
+      "journal": "Next Materials",
+      "authors": "Nisrine Berdai et al.",
+      "year": 2026,
+      "published": "2026-11-27",
+      "category": "construction",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "title": "Unraveling the Role of Extrusion Parameters in Bio- and Synthetic-Based Polyamide Fiber Composites",
+      "url": "https://doi.org/10.3390/polym18222891",
+      "doi": "10.3390/polym18222891",
+      "journal": "Polymers",
+      "authors": "Rumeysa Yıldırım et al.",
+      "year": 2026,
+      "published": "2026-11-18",
+      "category": "textile",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "title": "Valorization of Hemp Shives Through the Production of Bio-Based Particleboards Bonded with Calcium Lignosulfonate: A Preliminary Study",
+      "url": "https://doi.org/10.3390/f17121446",
+      "doi": "10.3390/f17121446",
+      "journal": "Forests",
+      "authors": "Viktor Savov et al.",
+      "year": 2026,
+      "published": "2026-11-27",
+      "category": "construction",
+      "first_seen": "2026-11-30"
     }
   ]
 }

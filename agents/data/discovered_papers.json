@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T06:53:00.599795+00:00",
+  "updated_at": "2026-12-07T06:51:56.254682+00:00",
   "notes": "Papers already posted in weekly research digest issues. The weekly paper report skips these DOIs/URLs.",
   "papers": [
     {
@@ -1796,6 +1796,138 @@
       "published": "2026-11-27",
       "category": "construction",
       "first_seen": "2026-11-30"
+    },
+    {
+      "title": "A phase II, randomised, placebo-controlled, double-blind trial of cannabis extract for amyotrophic lateral sclerosis: the EMERALD trial",
+      "url": "https://doi.org/10.1136/bmjno-2026-001766",
+      "doi": "10.1136/bmjno-2026-001766",
+      "journal": "BMJ Neurology Open",
+      "authors": "Berzenn Urbi et al.",
+      "year": 2026,
+      "published": "2026-11-11",
+      "category": "medical",
+      "first_seen": "2026-12-07"
+    },
+    {
+      "title": "Growing Medium Determines Inflorescence and Cannabinoid Yield of Indoor-Cultivated Cannabis Under Fixed Fertigation",
+      "url": "https://doi.org/10.3390/agronomy16232429",
+      "doi": "10.3390/agronomy16232429",
+      "journal": "Agronomy",
+      "authors": "Alexandra Kuklina et al.",
+      "year": 2026,
+      "published": "2026-12-01",
+      "category": "agronomy",
+      "first_seen": "2026-12-07"
+    },
+    {
+      "title": "Multimodal lipid biomarker signatures of cannabis use disorder identified through machine learning analyses",
+      "url": "https://doi.org/10.1038/s41398-026-04584-4",
+      "doi": "10.1038/s41398-026-04584-4",
+      "journal": "Translational Psychiatry",
+      "authors": "L. Cinnamon Bidwell et al.",
+      "year": 2026,
+      "published": "2026-11-27",
+      "category": "medical",
+      "first_seen": "2026-12-07"
+    },
+    {
+      "title": "Sustainable Cementless Composites with Hemp Fibers and Shives from Agricultural and Construction Waste",
+      "url": "https://doi.org/10.1007/s11665-026-15567-3",
+      "doi": "10.1007/s11665-026-15567-3",
+      "journal": "Journal of Materials Engineering and Performance",
+      "authors": "Aylin Özodabaş et al.",
+      "year": 2026,
+      "published": "2026-11-27",
+      "category": "construction",
+      "first_seen": "2026-12-07"
+    },
+    {
+      "title": "Variability of yield and potency in homegrown Cannabis sativa L. in Germany: a citizen science study",
+      "url": "https://doi.org/10.1038/s41598-026-82115-3",
+      "doi": "10.1038/s41598-026-82115-3",
+      "journal": "Scientific Reports",
+      "authors": "Christian Mason et al.",
+      "year": 2026,
+      "published": "2026-11-29",
+      "category": "policy",
+      "first_seen": "2026-12-07"
+    },
+    {
+      "title": "Limonene: A potent biostimulant for improving the drought tolerance in industrial hemp",
+      "url": "https://doi.org/10.1016/j.indcrop.2026.124773",
+      "doi": "10.1016/j.indcrop.2026.124773",
+      "journal": "Industrial Crops and Products",
+      "authors": "Shah Fahad et al.",
+      "year": 2026,
+      "published": "2026-11-13",
+      "category": "agronomy",
+      "first_seen": "2026-12-07"
+    },
+    {
+      "title": "THC Beverage Social Media Advertisements—When Wellness Sells Intoxication",
+      "url": "https://doi.org/10.1001/jamahealthforum.2026.4701",
+      "doi": "10.1001/jamahealthforum.2026.4701",
+      "journal": "JAMA Health Forum",
+      "authors": "Julia Chen-Sankey",
+      "year": 2026,
+      "published": "2026-11-25",
+      "category": "policy",
+      "first_seen": "2026-12-07"
+    },
+    {
+      "title": "Accumulation by legalization: the accelerated transformation of California’s drug war agrarianism",
+      "url": "https://doi.org/10.1080/03066150.2026.2758256",
+      "doi": "10.1080/03066150.2026.2758256",
+      "journal": "The Journal of Peasant Studies",
+      "authors": "Michael Polson et al.",
+      "year": 2026,
+      "published": "2026-11-20",
+      "category": "policy",
+      "first_seen": "2026-12-07"
+    },
+    {
+      "title": "Mechanical Behavior and Durability of Hemp Shives-Based Biocomposites",
+      "url": "https://doi.org/10.3390/app162311858",
+      "doi": "10.3390/app162311858",
+      "journal": "Applied Sciences",
+      "authors": "Xinyu Lu et al.",
+      "year": 2026,
+      "published": "2026-11-29",
+      "category": "construction",
+      "first_seen": "2026-12-07"
+    },
+    {
+      "title": "Pharmacology, folklore, and the cannabis entourage effect: do cannabidiol or select terpenes reliably alter the clinical effects of THC?",
+      "url": "https://doi.org/10.1080/13880209.2026.2766625",
+      "doi": "10.1080/13880209.2026.2766625",
+      "journal": "Pharmaceutical Biology",
+      "authors": "Peter S. Cogan",
+      "year": 2026,
+      "published": "2026-12-01",
+      "category": "medical",
+      "first_seen": "2026-12-07"
+    },
+    {
+      "title": "Beyond the ‘One-Size-Fits-All’ Paradigm: A Scoping Review of the Shared Genetic Landscape of Cannabinoids and Opioids",
+      "url": "https://doi.org/10.3390/cancers18233857",
+      "doi": "10.3390/cancers18233857",
+      "journal": "Cancers",
+      "authors": "Massimo Allegri et al.",
+      "year": 2026,
+      "published": "2026-11-30",
+      "category": "medical",
+      "first_seen": "2026-12-07"
+    },
+    {
+      "title": "Study of industrial hemp nonwovens’ properties and their potential applications",
+      "url": "https://doi.org/10.34216/2587-6147-2026-3-73-59-63",
+      "doi": "10.34216/2587-6147-2026-3-73-59-63",
+      "journal": "Technologies & Quality",
+      "authors": "Aziza Salavatovna Nasretdinova et al.",
+      "year": 2026,
+      "published": "2026-11-19",
+      "category": "textile",
+      "first_seen": "2026-12-07"
     }
   ]
 }
